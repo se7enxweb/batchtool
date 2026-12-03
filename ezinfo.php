@@ -5,7 +5,8 @@ class batchtoolInfo
     {
         return array(
             'Name' => "Batchtool",
-            'Version' => "2.0 beta",
+            'Version' => "1.2",
+            'Official status' => "Approved",
             'Copyright' => "Copyright (C) 2010 A.Bakkeboe",
             'License' => "GNU General Public License v2.0"
         );

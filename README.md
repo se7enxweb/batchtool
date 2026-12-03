@@ -21,3 +21,5 @@ objects.
 
 This is intended as a command line tool, allthough it has been set up as a 
 cronjob in case that could come in handy for some tasks.
+
+**Official status:** Officially Approved for Exponential 6.
